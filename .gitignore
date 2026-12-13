@@ -12,3 +12,4 @@ logs/
 
 # Temporary files
 *.tmp
+secret-test.txt
